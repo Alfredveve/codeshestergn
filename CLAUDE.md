@@ -89,7 +89,6 @@ Routes : `GET /api/{health,profile,services,services/{slug},formations,formation
   jetable.
 - **Non vérifié** : la construction de l'image Docker (Docker absent de la machine) — le
   premier déploiement Render servira de test.
-- **Rien n'est commité ni poussé** depuis le commit `186e726` : les changements
-  d'hébergement attendent l'accord de l'utilisateur.
+- Changements d'hébergement commités et poussés sur `main` (commit `ce57497`).
 - Reste à faire par l'utilisateur : créer les comptes Neon, Render et Cloudflare et suivre
   les étapes du plan.
