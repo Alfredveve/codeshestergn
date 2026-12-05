@@ -1,0 +1,13 @@
+# Rust
+backend/target/
+# Node
+frontend/node_modules/
+frontend/dist/
+# Données locales et secrets
+backend/data/messages.jsonl
+/data/
+.env
+*.local
+
+# Réglages locaux de Claude Code
+.claude/settings.local.json

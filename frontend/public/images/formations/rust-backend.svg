@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Formation back-end performant avec Rust et Axum">
+  <title>Formation back-end performant avec Rust et Axum</title>
+  <defs>
+    <radialGradient id="glowA" cx="85%" cy="15%" r="60%"><stop offset="0" stop-color="#f08a10" stop-opacity=".35"/><stop offset="1" stop-color="#f08a10" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB" cx="8%" cy="95%" r="55%"><stop offset="0" stop-color="#009460" stop-opacity=".28"/><stop offset="1" stop-color="#009460" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000" flood-opacity=".45"/></filter>
+  </defs>
+  <rect width="1200" height="675" fill="#0c1324"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glowA)"/>
+  <rect width="1200" height="675" fill="url(#glowB)"/>
+  <g filter="url(#shadow)">
+    <rect x="140" y="150" width="560" height="380" rx="18" fill="#0a0f1d" stroke="#ffffff" stroke-opacity=".08"/>
+    <path d="M140 168a18 18 0 0 1 18-18h524a18 18 0 0 1 18 18v26H140z" fill="#24304f"/>
+    <circle cx="166" cy="172" r="6" fill="#ce1126"/><circle cx="186" cy="172" r="6" fill="#fcd116"/><circle cx="206" cy="172" r="6" fill="#009460"/>
+  </g>
+  <text x="172" y="230" font-family="Consolas, monospace" font-size="22"><tspan fill="#34d399">$ </tspan><tspan fill="#cbd5e1">cargo run --release</tspan></text>
+  <text x="172" y="264" font-family="Consolas, monospace" font-size="22"><tspan fill="#64748b"></tspan><tspan fill="#64748b">   Compiling api v1.0.0</tspan></text>
+  <text x="172" y="298" font-family="Consolas, monospace" font-size="22"><tspan fill="#64748b"></tspan><tspan fill="#64748b">    Finished release in 9.2s</tspan></text>
+  <text x="172" y="332" font-family="Consolas, monospace" font-size="22"><tspan fill="#cbd5e1"></tspan><tspan fill="#cbd5e1">API à l'écoute sur :8088</tspan></text>
+  <text x="172" y="366" font-family="Consolas, monospace" font-size="22"><tspan fill="#cbd5e1"></tspan><tspan fill="#cbd5e1"></tspan></text>
+  <text x="172" y="400" font-family="Consolas, monospace" font-size="22"><tspan fill="#38bdf8">GET  </tspan><tspan fill="#cbd5e1">/api/formations   200  1 ms</tspan></text>
+  <text x="172" y="434" font-family="Consolas, monospace" font-size="22"><tspan fill="#fbad2b">POST </tspan><tspan fill="#cbd5e1">/api/contact      201  2 ms</tspan></text>
+  <text x="172" y="468" font-family="Consolas, monospace" font-size="22"><tspan fill="#38bdf8">GET  </tspan><tspan fill="#cbd5e1">/api/health       200  0 ms</tspan></text>
+  <rect x="172" y="484" width="13" height="24" fill="#fbad2b"/>
+  <g filter="url(#shadow)"><path d="M1049.3 256.9L1049.3 283.1L1027.3 285.0L1021.7 305.7L1039.8 318.3L1026.8 341.0L1006.7 331.6L991.6 346.7L1001.0 366.8L978.3 379.8L965.7 361.7L945.0 367.3L943.1 389.3L916.9 389.3L915.0 367.3L894.3 361.7L881.7 379.8L859.0 366.8L868.4 346.7L853.3 331.6L833.2 341.0L820.2 318.3L838.3 305.7L832.7 285.0L810.7 283.1L810.7 256.9L832.7 255.0L838.3 234.3L820.2 221.7L833.2 199.0L853.3 208.4L868.4 193.3L859.0 173.2L881.7 160.2L894.3 178.3L915.0 172.7L916.9 150.7L943.1 150.7L945.0 172.7L965.7 178.3L978.3 160.2L1001.0 173.2L991.6 193.3L1006.7 208.4L1026.8 199.0L1039.8 221.7L1021.7 234.3L1027.3 255.0Z" fill="#f08a10"/><circle cx="930" cy="270" r="42" fill="#0c1324"/><path d="M1149.2 428.4L1149.2 451.6L1134.2 453.3L1127.7 471.1L1138.1 482.0L1123.2 499.8L1110.7 491.5L1094.2 501.0L1095.2 515.9L1072.3 520.0L1068.1 505.6L1049.4 502.3L1040.5 514.3L1020.4 502.8L1026.4 489.0L1014.2 474.4L999.6 478.0L991.7 456.2L1005.1 449.5L1005.1 430.5L991.7 423.8L999.6 402.0L1014.2 405.6L1026.4 391.0L1020.4 377.2L1040.5 365.7L1049.4 377.7L1068.1 374.4L1072.3 360.0L1095.2 364.1L1094.2 379.0L1110.7 388.5L1123.2 380.2L1138.1 398.0L1127.7 408.9L1134.2 426.7Z" fill="#cbd5e1"/><circle cx="1070" cy="440" r="28" fill="#0c1324"/><path d="M915.3 460.9L915.3 479.1L904.7 480.4L899.0 494.2L905.5 502.6L892.6 515.5L884.2 509.0L870.4 514.7L869.1 525.3L850.9 525.3L849.6 514.7L835.8 509.0L827.4 515.5L814.5 502.6L821.0 494.2L815.3 480.4L804.7 479.1L804.7 460.9L815.3 459.6L821.0 445.8L814.5 437.4L827.4 424.5L835.8 431.0L849.6 425.3L850.9 414.7L869.1 414.7L870.4 425.3L884.2 431.0L892.6 424.5L905.5 437.4L899.0 445.8L904.7 459.6Z" fill="#009460"/><circle cx="860" cy="470" r="20" fill="#0c1324"/></g>
+  <g filter="url(#shadow)" transform="translate(890 220)">
+    <path d="M40 0l40 14v32c0 26-18 44-40 54C18 90 0 72 0 46V14z" fill="#fff8eb"/>
+    <path d="M22 50l13 13 25-27" fill="none" stroke="#009460" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g><rect y="667" width="400" height="8" fill="#ce1126"/><rect x="400" y="667" width="400" height="8" fill="#fcd116"/><rect x="800" y="667" width="400" height="8" fill="#009460"/></g>
+</svg>

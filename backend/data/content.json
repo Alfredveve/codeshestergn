@@ -1,0 +1,285 @@
+{
+  "profile": {
+    "brand": "Codeshestergn",
+    "tagline": "Votre partenaire de confiance en Guinée pour le conseil et les services informatiques",
+    "summary": "Codeshestergn est votre partenaire de confiance en Guinée pour tout ce qui concerne le conseil et les services informatiques. Nous sommes spécialisés dans la création de sites web intuitifs, le développement d'applications mobiles innovantes et la fourniture de services informatiques sur mesure.",
+    "founder": "Alfred Veve Beavogui",
+    "location": {
+      "city": "Conakry",
+      "district": "Kagbélen",
+      "country": "Guinée"
+    },
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Alfredveve"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/albredveve.beavogui"
+      }
+    ],
+    "skills": [
+      "Python",
+      "Django",
+      "Rust",
+      "Axum",
+      "React",
+      "Vue.js",
+      "JavaScript",
+      "TypeScript",
+      "PostgreSQL",
+      "Tailwind CSS"
+    ],
+    "category": "Service de réparation d'ordinateurs",
+    "mission": "Notre équipe utilise les dernières technologies pour garantir des solutions efficaces et sécurisées. Chez Codeshestergn, nous nous engageons à propulser votre entreprise vers le succès numérique, pour qu'elle se développe et prospère dans l'ère digitale.",
+    "contact": {
+      "phone": "+224620833502",
+      "phone_display": "+224 620 83 35 02",
+      "hours": "Ouvert 24h/24, 7j/7",
+      "whatsapp": "224662858516",
+      "whatsapp_display": "+224 662 85 85 16"
+    },
+    "google": {
+      "listing_url": "https://www.google.com/search?q=Codeshestergn",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Codeshestergn%20Kagb%C3%A9len%20Conakry",
+      "reviews_count": 7
+    }
+  },
+  "services": [
+    {
+      "slug": "reparation-ordinateurs",
+      "title": "Réparation & maintenance d'ordinateurs",
+      "icon": "wrench",
+      "summary": "Dépannage matériel et logiciel, nettoyage et optimisation de vos ordinateurs.",
+      "description": "Notre cœur de métier : remettre vos ordinateurs en état et les garder performants. Nous diagnostiquons la panne, réparons le matériel ou le logiciel, optimisons les performances et récupérons vos données.",
+      "features": [
+        "Dépannage logiciel et matériel",
+        "Nettoyage et optimisation des performances",
+        "Installation de logiciels et mises à jour",
+        "Récupération de données"
+      ]
+    },
+    {
+      "slug": "reparation-imprimantes",
+      "title": "Réparation & maintenance d'imprimantes",
+      "icon": "printer",
+      "summary": "Dépannage et entretien de vos imprimantes Epson, HP, Canon et autres marques.",
+      "description": "Bourrage papier, impression pâle ou rayée, message d'erreur, imprimante qui ne répond plus : nous diagnostiquons et réparons vos imprimantes jet d'encre, laser et multifonctions, et assurons leur entretien pour éviter les pannes.",
+      "features": [
+        "Diagnostic et réparation des pannes",
+        "Nettoyage des têtes d'impression",
+        "Entretien préventif",
+        "Remplacement de pièces",
+        "Installation et configuration (USB, réseau, Wi-Fi)"
+      ],
+      "brands": [
+        "Epson",
+        "HP",
+        "Canon",
+        "Autres marques"
+      ]
+    },
+    {
+      "slug": "reparation-smartphones",
+      "title": "Réparation de smartphones",
+      "icon": "smartphone",
+      "summary": "Écran cassé, batterie fatiguée, téléphone bloqué : on s'en occupe.",
+      "description": "Nous réparons vos smartphones : remplacement d'écran, changement de batterie, résolution des problèmes logiciels et déblocage.",
+      "features": [
+        "Remplacement d'écran",
+        "Réparation de batterie",
+        "Résolution de problèmes logiciels",
+        "Déblocage de téléphones"
+      ]
+    },
+    {
+      "slug": "vente-ordinateurs-imprimantes",
+      "title": "Vente d'ordinateurs & d'imprimantes",
+      "icon": "store",
+      "summary": "Ordinateurs portables, PC de bureau et imprimantes, avec conseil et installation.",
+      "description": "Nous vendons des ordinateurs portables, des ordinateurs de bureau et des imprimantes (jet d'encre, laser, multifonctions). Nous vous aidons à choisir le matériel adapté à votre usage et à votre budget, puis nous l'installons et le configurons pour vous.",
+      "features": [
+        "Ordinateurs portables",
+        "Ordinateurs de bureau (PC)",
+        "Imprimantes jet d'encre, laser et multifonctions",
+        "Conseil selon votre usage et votre budget",
+        "Installation et mise en service"
+      ]
+    },
+    {
+      "slug": "creation-sites-web",
+      "title": "Création de sites web",
+      "icon": "globe",
+      "summary": "Des sites web intuitifs pour présenter et développer votre activité.",
+      "description": "Nous concevons des sites web intuitifs, rapides et adaptés au mobile, avec les dernières technologies, pour donner à votre entreprise une présence en ligne efficace et sécurisée.",
+      "features": [
+        "Sites vitrines",
+        "Applications web de gestion",
+        "Adaptés aux mobiles",
+        "Mise en ligne et suivi"
+      ]
+    },
+    {
+      "slug": "applications-mobiles",
+      "title": "Applications mobiles",
+      "icon": "app",
+      "summary": "Le développement d'applications mobiles innovantes pour vos clients et vos équipes.",
+      "description": "De l'idée à la publication, nous développons des applications mobiles innovantes qui répondent aux besoins concrets de votre entreprise et de vos clients.",
+      "features": [
+        "Étude du besoin",
+        "Conception de l'interface",
+        "Développement et tests",
+        "Publication et maintenance"
+      ]
+    },
+    {
+      "slug": "conseil-informatique",
+      "title": "Conseil & services sur mesure",
+      "icon": "lightbulb",
+      "summary": "Des conseils et des solutions informatiques adaptés à votre entreprise.",
+      "description": "Nous vous accompagnons dans vos choix technologiques et construisons des services informatiques sur mesure, efficaces et sécurisés, pour accompagner la transformation numérique de votre entreprise.",
+      "features": [
+        "Audit et conseil",
+        "Solutions sur mesure",
+        "Sécurité des données",
+        "Accompagnement numérique"
+      ]
+    }
+  ],
+  "formations": [
+    {
+      "slug": "bureautique",
+      "title": "Bureautique et outils numériques",
+      "level": "Débutant",
+      "format": "Présentiel",
+      "summary": "Maîtriser l'ordinateur, le traitement de texte, le tableur et Internet.",
+      "modules": [
+        "Prise en main de l'ordinateur",
+        "Traitement de texte",
+        "Tableur et calculs",
+        "Messagerie et recherche sur Internet"
+      ],
+      "image": "/images/formations/bureautique.svg",
+      "image_alt": "Ordinateur portable affichant un document et un tableur avec un graphique"
+    },
+    {
+      "slug": "python-django",
+      "title": "Développement web avec Python & Django",
+      "level": "Intermédiaire",
+      "format": "Présentiel ou en ligne",
+      "summary": "Construire une application web complète, de la base de données au déploiement.",
+      "modules": [
+        "Bases de Python",
+        "Modèles, vues et templates Django",
+        "Authentification et administration",
+        "Déploiement en production"
+      ],
+      "image": "/images/formations/python-django.svg",
+      "image_alt": "Éditeur de code relié à une base de données et une fusée de mise en ligne"
+    },
+    {
+      "slug": "frontend-react",
+      "title": "Front-end moderne : React & Tailwind CSS",
+      "level": "Intermédiaire",
+      "format": "Présentiel ou en ligne",
+      "summary": "Créer des interfaces rapides, accessibles et responsives.",
+      "modules": [
+        "JavaScript moderne et TypeScript",
+        "Composants et hooks React",
+        "Mise en page avec Tailwind CSS",
+        "Consommer une API REST"
+      ],
+      "image": "/images/formations/frontend-react.svg",
+      "image_alt": "Navigateur affichant une page construite à partir de composants réutilisables"
+    },
+    {
+      "slug": "rust-backend",
+      "title": "Back-end performant avec Rust & Axum",
+      "level": "Avancé",
+      "format": "En ligne",
+      "summary": "Écrire des API sûres et rapides avec l'écosystème Rust.",
+      "modules": [
+        "Ownership et gestion des erreurs",
+        "Programmation asynchrone avec Tokio",
+        "Routage et extracteurs Axum",
+        "Tests et déploiement"
+      ],
+      "image": "/images/formations/rust-backend.svg",
+      "image_alt": "Terminal montrant une API Rust qui répond aux requêtes, avec des engrenages"
+    },
+    {
+      "slug": "maintenance-pc",
+      "title": "Maintenance et réparation de PC",
+      "level": "Débutant",
+      "format": "Présentiel",
+      "summary": "Apprendre à diagnostiquer, entretenir et réparer un ordinateur.",
+      "modules": [
+        "Architecture d'un ordinateur",
+        "Diagnostic des pannes",
+        "Installation de systèmes",
+        "Bonnes pratiques de sécurité"
+      ],
+      "image": "/images/formations/maintenance-pc.svg",
+      "image_alt": "Tour d'ordinateur ouverte avec carte mère, barrette mémoire et tournevis"
+    },
+    {
+      "slug": "maintenance-imprimantes",
+      "title": "Maintenance et réparation d'imprimantes",
+      "level": "Débutant",
+      "format": "Présentiel",
+      "summary": "Installer, entretenir et dépanner les imprimantes Epson, HP, Canon et autres marques.",
+      "modules": [
+        "Fonctionnement des imprimantes jet d'encre et laser",
+        "Installation, pilotes et partage en réseau",
+        "Entretien et nettoyage des têtes d'impression",
+        "Diagnostic des pannes courantes (bourrages, erreurs)",
+        "Remplacement des pièces d'usure"
+      ],
+      "image": "/images/formations/maintenance-imprimantes.svg",
+      "image_alt": "Imprimante multifonction ouverte avec cartouches, feuille imprimée et outils de réparation"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "pcodeshestergn",
+      "title": "Plateforme Codeshestergn",
+      "summary": "Plateforme de maintenance, de prestation de services informatiques et de formations, avec administration intégrée.",
+      "stack": [
+        "Django",
+        "JavaScript",
+        "PostgreSQL"
+      ],
+      "repo_url": "https://github.com/Alfredveve/Pcodeshestergn"
+    },
+    {
+      "slug": "gestion-stock-veve",
+      "title": "Gestion de stock & facturation",
+      "summary": "Application de gestion de stock complète avec facturation, devis et suivi des paiements.",
+      "stack": [
+        "Django",
+        "TypeScript"
+      ],
+      "repo_url": "https://github.com/Alfredveve/GestionSTOCK_VEVE"
+    },
+    {
+      "slug": "nloger",
+      "title": "nLoger",
+      "summary": "Application web développée en JavaScript.",
+      "stack": [
+        "JavaScript"
+      ],
+      "repo_url": "https://github.com/Alfredveve/nLoger"
+    },
+    {
+      "slug": "portfolio",
+      "title": "Portfolio",
+      "summary": "Portfolio personnel présentant mes réalisations.",
+      "stack": [
+        "HTML",
+        "CSS"
+      ],
+      "repo_url": "https://github.com/Alfredveve/potfolio_veve"
+    }
+  ]
+}
