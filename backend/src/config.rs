@@ -26,6 +26,8 @@ pub struct Config {
     pub messages_path: PathBuf,
     /// Dossier du front-end buildé (`frontend/dist`) à servir en production.
     pub static_dir: Option<PathBuf>,
+    /// URL PostgreSQL : si elle est définie, les messages vont en base plutôt que dans un fichier.
+    pub database_url: Option<String>,
 }
 
 impl Default for Config {
@@ -37,6 +39,7 @@ impl Default for Config {
             content_path: None,
             messages_path: PathBuf::from("data/messages.jsonl"),
             static_dir: None,
+            database_url: None,
         }
     }
 }
@@ -70,6 +73,11 @@ impl Config {
         }
         if let Ok(v) = std::env::var("MESSAGES_PATH") {
             cfg.messages_path = PathBuf::from(v);
+        }
+        if let Ok(v) = std::env::var("DATABASE_URL").map(|v| v.trim().to_owned())
+            && !v.is_empty()
+        {
+            cfg.database_url = Some(v);
         }
         if let Ok(v) = std::env::var("STATIC_DIR") {
             cfg.static_dir = Some(PathBuf::from(v));

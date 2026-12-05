@@ -1,0 +1,27 @@
+# Blueprint Render : API Rust en offre gratuite.
+# Render > New > Blueprint > choisir le dépôt GitHub : ce fichier est lu automatiquement.
+services:
+  - type: web
+    name: codeshestergn-api
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /api/health
+    autoDeploy: true
+    # Ne redéployer l'API que si le back-end change.
+    buildFilter:
+      paths:
+        - backend/**
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: RUST_LOG
+        value: info,tower_http=info
+      # URL du site Cloudflare Pages, ex. https://codeshestergn.pages.dev
+      - key: ALLOWED_ORIGINS
+        sync: false
+      # Chaîne de connexion Neon (postgresql://...?sslmode=require)
+      - key: DATABASE_URL
+        sync: false

@@ -20,13 +20,23 @@ impl AppState {
             None => EMBEDDED_CONTENT.to_owned(),
         };
         let content: Content = serde_json::from_str(&raw)?;
-        Ok(Self::new(content, config))
+        let store = match &config.database_url {
+            Some(url) => MessageStore::postgres(url).await?,
+            None => MessageStore::file(config.messages_path.clone()),
+        };
+        tracing::info!(stockage = store.backend_name(), "messages de contact");
+        Ok(Self::with_store(content, store))
     }
 
+    /// État avec stockage fichier (local et tests).
     pub fn new(content: Content, config: &Config) -> Self {
+        Self::with_store(content, MessageStore::file(config.messages_path.clone()))
+    }
+
+    pub fn with_store(content: Content, store: MessageStore) -> Self {
         Self {
             content: Arc::new(content),
-            messages: Arc::new(MessageStore::new(config.messages_path.clone())),
+            messages: Arc::new(store),
         }
     }
 

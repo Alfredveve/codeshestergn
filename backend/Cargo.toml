@@ -20,11 +20,12 @@ validator = { version = "0.21", features = ["derive"] }
 chrono = { version = "0.4", features = ["serde"] }
 uuid = { version = "1", features = ["v4", "serde"] }
 dotenvy = "0.15"
+sqlx = { version = "0.9", default-features = false, features = ["runtime-tokio", "tls-rustls-ring-webpki", "postgres", "macros", "migrate", "uuid", "chrono"] }
 
 [dev-dependencies]
 http-body-util = "0.1"
 
 [profile.release]
-lto = true
+lto = "thin"
 codegen-units = 1
 strip = true

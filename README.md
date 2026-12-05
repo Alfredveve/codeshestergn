@@ -107,7 +107,12 @@ cd backend; cargo fmt --check; cargo clippy --all-targets; cargo test
 cd frontend; npm run lint; npm run build
 ```
 
-## Production
+## Hébergement gratuit
+
+Plan complet et étapes de mise en ligne : **[docs/HEBERGEMENT.md](docs/HEBERGEMENT.md)**
+(site sur Cloudflare Pages, API sur Render, messages de contact dans PostgreSQL Neon).
+
+## Production sur un seul serveur
 
 Une seule image sert l'API et le site React :
 
